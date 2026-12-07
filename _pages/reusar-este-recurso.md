@@ -44,11 +44,11 @@ Si reutilizas este recurso, debes:
 
 Una forma recomendada de atribución es la siguiente:
 
-**Rogel-Salazar, Rosario (2026). _El conocimiento en abierto: guía práctica sobre licencias Creative Commons_. Recurso educativo abierto. Licencia CC BY 4.0. Zenodo. https://doi.org/10.5281/zenodo.23099120. Disponible en: https://rosariorogel.net/cc-oer-mexico/**
+**Rogel-Salazar, Rosario (2026). _El conocimiento en abierto: guía práctica sobre licencias Creative Commons_. Recurso educativo abierto. Licencia CC BY 4.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.23099120" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.23099120</a>. Disponible en: <a href="https://rosariorogel.net/cc-oer-mexico/" target="_blank" rel="noopener">https://rosariorogel.net/cc-oer-mexico/</a>**. 
 
 El DOI representa todas las versiones del recurso y lleva siempre a la más reciente; una copia de cada versión queda preservada en Zenodo.
 
-El código fuente editable está disponible en GitHub: https://github.com/rosariorogel/cc-oer-mexico
+El código fuente editable está disponible en GitHub: <a href="https://github.com/rosariorogel/cc-oer-mexico" target="_blank" rel="noopener">https://github.com/rosariorogel/cc-oer-mexico</a>. 
 
 ## Sobre contenidos específicos
 
