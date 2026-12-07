@@ -1,20 +1,19 @@
 {
   "title": "El conocimiento en abierto: guía práctica sobre licencias Creative Commons",
+  "description": "Recurso educativo abierto en español sobre licencias Creative Commons, dirigido a estudiantes de pregrado y posgrado y a docentes de Ciencias Sociales y Humanidades, con énfasis en el contexto mexicano y latinoamericano. Se organiza como una ruta de aprendizaje en siete secciones: principios de las licencias, atribución con TASL, excepciones y limitaciones, la Ley Federal del Derecho de Autor, elección de licencia, casos prácticos y autoevaluación. Sitio en vivo: https://rosariorogel.net/cc-oer-mexico/",
   "upload_type": "lesson",
   "license": "cc-by-4.0",
+  "language": "spa",
   "creators": [
     {
       "name": "Rogel-Salazar, Rosario",
-      "affiliation": "Universidad Autónoma del Estado de México"
+      "affiliation": "Universidad Autónoma del Estado de México",
+      "orcid": "0000-0002-6018-0635"
     }
   ],
-  "language": "spa",
-  "keywords": [
-    "Creative Commons",
-    "recursos educativos abiertos",
-    "licencias abiertas",
-    "derecho de autor",
-    "México"
+  "keywords": ["Creative Commons", "recursos educativos abiertos", "licencias abiertas", "derecho de autor", "México"],
+  "related_identifiers": [
+    { "identifier": "https://rosariorogel.net/cc-oer-mexico/", "relation": "isSupplementTo" }
   ],
   "notes": "Contenidos educativos bajo CC BY 4.0 (véase LICENSE), salvo las imágenes de terceros indicadas en cada página, que conservan su propia licencia. El código del sitio se basa en la plantilla Beautiful Jekyll, de Dean Attali, bajo licencia MIT (véase LICENSE-CODE). Incluye contenidos adaptados del Creative Commons Certificate (CC BY 4.0)."
 }
