@@ -113,3 +113,9 @@ Si adaptas este recurso, se recomienda:
 <p style="margin:0;">
   This resource not only reuses openly licensed content, but also seeks to model responsible and transparent practices of attribution and reuse.
 </p> 
+
+## Cómo citar este recurso
+
+Rogel-Salazar, R. (2026). *El conocimiento en abierto: guía práctica sobre licencias Creative Commons* [Recurso educativo abierto]. Zenodo. <https://doi.org/10.5281/zenodo.23099120>
+
+Este DOI representa todas las versiones del recurso y lleva siempre a la más reciente. Una copia de cada versión queda preservada en Zenodo. 
