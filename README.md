@@ -1,4 +1,8 @@
-# CC OER México
+# CC OER México 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23099120.svg)](https://doi.org/10.5281/zenodo.23099120)
+
+**Cómo citar:** Rogel-Salazar, R. (2026). *El conocimiento en abierto: guía práctica sobre licencias Creative Commons* [Recurso educativo abierto]. Zenodo. https://doi.org/10.5281/zenodo.23099120. 
 
 A Spanish-language Open Educational Resource on Creative Commons licensing and attribution practices, contextualized for Mexico.
 
