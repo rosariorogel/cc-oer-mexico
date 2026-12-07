@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Si reutilizas este recurso, cítalo así."
+type: software
+title: "El conocimiento en abierto: guía práctica sobre licencias Creative Commons"
+authors:
+  - family-names: "Rogel-Salazar"
+    given-names: "Rosario"
+    orcid: "https://orcid.org/0000-0002-6018-0635"
+    affiliation: "Universidad Autónoma del Estado de México"
+license: CC-BY-4.0
+url: "https://rosariorogel.net/cc-oer-mexico/"
+repository-code: "https://github.com/rosariorogel/cc-oer-mexico"
+doi: "10.5281/zenodo.23099120"
